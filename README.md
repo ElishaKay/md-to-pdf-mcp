@@ -15,6 +15,10 @@ mcp-name: io.github.wmarceau/md-to-pdf
 - **Batch Conversion** - Process multiple files at once
 - **MCP Integration** - Use as an MCP server for AI assistants
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/marceausolutions-md-to-pdf-mcp).
+
 ## Use Cases
 
 - Convert documentation to shareable PDFs
